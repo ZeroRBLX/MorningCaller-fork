@@ -6,6 +6,5 @@
         <item name="android:statusBarColor">@color/se_background</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="android:navigationBarColor">@color/se_background</item>
-        <item name="android:windowLightNavigationBar">true</item>
     </style>
 </resources>
