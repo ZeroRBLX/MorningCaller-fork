@@ -1,11 +1,12 @@
-# MorningCaller
-<p align="left">
-  <img src="./screenshot.jpg" height=500>
-  <img src="./screenshotS20.jpg" height=500>
-</p>
+# MorningCaller-fork
 
-### 가상으로 전화가 오게 만들고, 받으면 오디오가 재생되게도 할 수 있으며, 시간을 지정해서 원하는 시간에 알람처럼 사용할 수 있는 유용한 앱입니다.
-This is a useful app that lets you simulate incoming calls—complete with audio that plays when you answer—and allows you to schedule calls for specific times, much like an alarm.
+### 오래된 기기도 지원하게 만드는 포크(fork)한 Repo입니다.
+아직은 개발을 해야 되고 대충 만들었기 때문에 앱이 튕기는 등 버그가 발생할 수 있는 점 양해 부탁드립니다.
 
 ### 한국어와 영어를 지원합니다.
 This app supports Korean and English.
+
+### 크레딧
+leh0726: 원본 MorningCaller 앱
+
+Claude: leh0726님과 같이 개발한 AI.(커밋 기록에서 찾음.)
