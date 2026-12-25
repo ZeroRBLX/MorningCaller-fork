@@ -4,15 +4,16 @@ plugins {
 
 android {
     namespace 'com.w401.morningcaller'
-    compileSdk 34
+    compileSdk 35
 
     defaultConfig {
         applicationId 'com.w401.morningcaller'
-        minSdk 20          // minimum supported API. (API info: A to B list. API(A) to Android version(B): 32 is 12L, 31 is 12, 30 is 11, 29 is 10, 28 is 9, 27 is 8.1, 26 is 8.0, 25 is 7.1?, 24 is 7.0, 23 is 6.0, 22 is 5.1?, 21 is 5.0?, 20 is 4.4, 19 is 4.3 & 18 is 4.2 & 17 is 4.1, 16 is 4.0)
+        minSdk 24          // minimum supported API. (API info: A to B list. API(A) to Android version(B): 32 is 12L, 31 is 12, 30 is 11, 29 is 10, 28 is 9, 27 is 8.1, 26 is 8.0, 25 is 7.1?, 24 is 7.0, 23 is 6.0, 22 is 5.1?, 21 is 5.0?, 20 is 4.4, 19 is 4.3 & 18 is 4.2 & 17 is 4.1, 16 is 4.0)
+        // make sure it's same or higher than API 24!(Nougat 7.0)
         targetSdk 35 // recommended supported API. (Currently set to 35(Android 15) because Android 14 does not install legacy apps)
-        versionCode 261200002 // real full version number.(like windows build number?) if version number is same or higher than installed version, you can update it.
+        versionCode 261200003 // real full version number.(like windows build number?) if version number is same or higher than installed version, you can update it.
         // make sure value not higher than 32bit integer limit!(2147483647)
-        versionName '2612-2' // version shown to user.
+        versionName '2612-3' // version shown to user.
         ndk {
             abiFilters 'arm64-v8a'
         }
