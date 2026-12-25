@@ -12,9 +12,9 @@ android {
         // tested in JDK 17: minimum api needs to be higher than 23
         // tested in JDK 21: make sure it's same or higher than API 24!(Nougat 7.0)
         targetSdk 35 // recommended supported API. (Currently set to 35(Android 15) because Android 14 does not install legacy apps)
-        versionCode 261200003 // real full version number.(like windows build number?) if version number is same or higher than installed version, you can update it.
+        versionCode 261200006 // real full version number.(like windows build number?) if version number is same or higher than installed version, you can update it.
         // make sure value not higher than 32bit integer limit!(2147483647)
-        versionName '2612-5' // version shown to user.
+        versionName '2612-6' // version shown to user.
         ndk {
             abiFilters 'arm64-v8a'
         }
