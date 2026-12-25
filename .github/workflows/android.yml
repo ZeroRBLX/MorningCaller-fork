@@ -2,9 +2,9 @@ name: Android CI
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "lab-without_oneui_layout" ]
   pull_request:
-    branches: [ "main" ]
+    branches: [ "lab-without_oneui_layout" ]
 
 jobs:
   build:
